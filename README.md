@@ -111,3 +111,25 @@ Shell2Clear includes an interactive procedural 3D plant by default, but also sup
 - [x] **Sustainability & Residuals:** Segregated acid/alkali streams, protein liquor recovery, and non-toxic sludge handling.
 - [x] **Experimental Lab:** Data repository with CSV import/export and validation.
 - [x] **Printable Technical Dossier:** Instant browser print-to-PDF formatting and comprehensive export.
+
+---
+
+## Limitations
+
+- **Simulation Calibration:** The 18-stage material balance and OPEX calculations ($\sim\text{₹}18.75/\text{m}^3$) are deterministic engineering planning models; empirical jar-test curves must be calibrated per textile dye-house effluent profile.
+- **Single-Browser State:** Experimental lab logs are persisted locally in the browser rather than a multi-user backend database.
+
+## Development Roadmap
+
+- [x] 24-unit procedural Three.js plant, 18-stage simulator, glTF/Blender model loader, and empirical jar-test logging.
+- [ ] Add Vitest verification tests for stoichiometric mass-balance and cost-intelligence formulas.
+- [ ] Add JSON/CSV batch telemetry import templates for FTIR `%DDA` spectroscopy outputs.
+
+## Scientific & Process References
+
+- **Thermochemical Chitin-to-Chitosan Conversion:** Acidic demineralization (`1.0M HCl`), alkaline deproteinization (`1.25M NaOH`), and heterogeneous deacetylation (`50% w/w NaOH`) targeting `%DDA > 85%`.
+
+## License
+
+Licensed under the [MIT License](./LICENSE).
+
